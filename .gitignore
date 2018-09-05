@@ -10,7 +10,7 @@ npm-debug.log
 src/data.json
 
 #Ignored Files Needed For Server
-.env
 .sendgrid.env
 
 logs/
+config.bat
